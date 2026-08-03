@@ -1,0 +1,56 @@
+[project]
+name = "dhritvan-server"
+version = "0.1.0"
+description = "Dhritvan Ground Station — High-Computation Mediator (FastAPI + Skyfield)."
+requires-python = ">=3.11"
+
+# The server is run from within this directory as `uvicorn src.main:app`, so
+# `src` is the top-level import package. Tooling below is configured to match.
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+# Codifies the rules.md guardrails as lint gates:
+#   ASYNC -> zero blocking sleep / blocking calls in async (§5)
+#   T20   -> no raw print(); use loguru (§5)
+#   BLE   -> no blind `except Exception` swallowing traces (§5)
+#   PTH   -> pathlib over os.path
+select = ["E", "F", "I", "UP", "B", "ASYNC", "SIM", "C4", "PTH", "T20", "BLE", "RUF"]
+ignore = []
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101"]  # asserts are expected in tests
+
+[tool.mypy]
+python_version = "3.13"  # actual runtime; ruff target-version stays py311 for source compat
+strict = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+plugins = ["pydantic.mypy"]
+mypy_path = "."
+
+[[tool.mypy.overrides]]
+module = "tests.*"
+disallow_untyped_defs = false
+disallow_untyped_calls = false
+disallow_untyped_decorators = false
+warn_return_any = false
+
+# Third-party libs without bundled type hints.
+[[tool.mypy.overrides]]
+module = ["skyfield.*", "asgi_lifespan.*"]
+ignore_missing_imports = true
+
+[tool.pydantic-mypy]
+init_forbid_extra = true
+init_typed = true
+warn_required_dynamic_aliases = true
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-ra -q"

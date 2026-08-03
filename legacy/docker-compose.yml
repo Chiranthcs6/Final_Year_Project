@@ -1,0 +1,15 @@
+services:
+  dia:
+    build: .
+    tty: true
+    stdin_open: true
+    volumes:
+      - ./:/app
+    devices:
+      - "/dev/ttyUSB0:/dev/ttyUSB0"
+      - "/dev/bus/usb:/dev/bus/usb:rwm"
+    restart: "no"
+
+network:
+  podman:
+    external: true

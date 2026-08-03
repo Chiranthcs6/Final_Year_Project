@@ -1,0 +1,56 @@
+[project]
+name = "dhritvan-worker"
+version = "0.1.0"
+description = "Dhritvan Ground Station — Low-Power Raspberry Pi Hardware Daemon."
+requires-python = ">=3.11"
+
+# The worker is run from within this directory as `python -m src.main`, so `src`
+# is the top-level import package. Tooling below is configured to match.
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+# Codifies the rules.md guardrails as lint gates:
+#   ASYNC -> zero blocking sleep / blocking calls in async (§5) — critical on the Pi
+#   T20   -> no raw print(); use loguru (§5)
+#   BLE   -> no blind `except Exception` swallowing traces (§5)
+#   PTH   -> pathlib over os.path
+select = ["E", "F", "I", "UP", "B", "ASYNC", "SIM", "C4", "PTH", "T20", "BLE", "RUF"]
+ignore = []
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101"]
+
+[tool.mypy]
+python_version = "3.13"  # actual runtime; ruff target-version stays py311 for source compat
+strict = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+plugins = ["pydantic.mypy"]
+mypy_path = "."
+
+[[tool.mypy.overrides]]
+module = "tests.*"
+disallow_untyped_defs = false
+disallow_untyped_calls = false
+disallow_untyped_decorators = false
+warn_return_any = false
+
+# Third-party libs without bundled type hints; ignore missing stubs.
+[[tool.mypy.overrides]]
+module = ["apscheduler.*", "serial.*", "serial_asyncio.*"]
+ignore_missing_imports = true
+
+[tool.pydantic-mypy]
+init_forbid_extra = true
+init_typed = true
+warn_required_dynamic_aliases = true
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-ra -q"

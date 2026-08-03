@@ -1,0 +1,105 @@
+{
+  "_comment": "Data-driven satellite catalog. TLEs are pulled live per NORAD id from Celestrak; this file supplies downlink/pipeline metadata. Users may also book with a fully custom TLE + pipeline.",
+  "satellites": [
+    {
+      "norad_id": 25338,
+      "name": "NOAA 15",
+      "frequency_hz": 137620000,
+      "mode": "APT",
+      "modulation": "AM",
+      "pipeline": "noaa_apt",
+      "bandwidth_hz": 40000,
+      "transmitter": "APT Downlink",
+      "transmitter_status": "Active",
+      "min_elevation_deg": 15.0
+    },
+    {
+      "norad_id": 28654,
+      "name": "NOAA 18",
+      "frequency_hz": 137912500,
+      "mode": "APT",
+      "modulation": "AM",
+      "pipeline": "noaa_apt",
+      "bandwidth_hz": 40000,
+      "transmitter": "APT Downlink",
+      "transmitter_status": "Active",
+      "min_elevation_deg": 15.0
+    },
+    {
+      "norad_id": 33591,
+      "name": "NOAA 19",
+      "frequency_hz": 137100000,
+      "mode": "APT",
+      "modulation": "AM",
+      "pipeline": "noaa_apt",
+      "bandwidth_hz": 40000,
+      "transmitter": "APT Downlink",
+      "transmitter_status": "Active",
+      "min_elevation_deg": 15.0
+    },
+    {
+      "norad_id": 44387,
+      "name": "METEOR-M2 2",
+      "frequency_hz": 137100000,
+      "mode": "LRPT",
+      "modulation": "QPSK",
+      "pipeline": "meteor_m2-x_lrpt",
+      "bandwidth_hz": 150000,
+      "symbol_rate": 72000,
+      "transmitter": "LRPT Downlink",
+      "transmitter_status": "Active",
+      "min_elevation_deg": 15.0
+    },
+    {
+      "norad_id": 57166,
+      "name": "METEOR-M2 3",
+      "frequency_hz": 137900000,
+      "mode": "LRPT",
+      "modulation": "QPSK",
+      "pipeline": "meteor_m2-x_lrpt",
+      "bandwidth_hz": 150000,
+      "symbol_rate": 72000,
+      "transmitter": "LRPT Downlink",
+      "transmitter_status": "Active",
+      "min_elevation_deg": 15.0
+    },
+    {
+      "norad_id": 25544,
+      "name": "ISS (ZARYA)",
+      "frequency_hz": 145800000,
+      "mode": "FM",
+      "modulation": "FM",
+      "pipeline": null,
+      "bandwidth_hz": 20000,
+      "transmitter": "ARISS Voice Repeater",
+      "transmitter_status": "Active",
+      "min_elevation_deg": 10.0
+    },
+    {
+      "norad_id": 39444,
+      "name": "FUNCUBE-1 (AO-73)",
+      "frequency_hz": 145935000,
+      "mode": "BPSK",
+      "modulation": "BPSK",
+      "pipeline": "baseband",
+      "bandwidth_hz": 20000,
+      "symbol_rate": 1200,
+      "transmitter": "BPSK Telemetry",
+      "transmitter_status": "Active",
+      "min_elevation_deg": 10.0
+    },
+    {
+      "norad_id": 38771,
+      "name": "METOP-B",
+      "frequency_hz": 1701300000,
+      "mode": "AHRPT",
+      "modulation": "QPSK",
+      "pipeline": "metop_ahrpt",
+      "bandwidth_hz": 4500000,
+      "symbol_rate": 2333333,
+      "transmitter": "AHRPT Downlink",
+      "transmitter_status": "Active",
+      "min_elevation_deg": 20.0
+    }
+  ]
+}

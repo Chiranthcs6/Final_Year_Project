@@ -1,0 +1,901 @@
+2026-07-11 13:35:38.456 | INFO     | __main__:run:68 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Starting Dhritvan worker daemon
+2026-07-11 13:35:38.457 | INFO     | src.cache:connect:66 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'path': '/tmp/claude-1000/-home-chiranthcs-Desktop-project-pppppppppppp/9ee53942-1eac-42c1-bfb6-aa3dcf23ee62/scratchpad/live_worker.db'} | Offline cache ready
+2026-07-11 13:35:38.458 | INFO     | src.hardware.rotor:connect:39 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'driver': 'MockRotor'} | Rotor connected (mock)
+2026-07-11 13:35:38.460 | INFO     | src.scheduler:start:66 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Worker scheduler started (sync every 10s)
+2026-07-11 13:35:38.517 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-11 13:35:38.517 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-11 13:35:48.148 | INFO     | src.hardware.sdr:start_recording:48 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'norad_id': 25544, 'pipeline': None, 'freq': 145800000} | MockSDR recording started for ISS (ZARYA)
+2026-07-11 13:35:48.149 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -62.0° outside [0.0, 180.0]
+2026-07-11 13:35:48.486 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-11 13:35:48.486 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-11 13:35:58.494 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-11 13:35:58.494 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-11 13:36:03.148 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -62.2° outside [0.0, 180.0]
+2026-07-11 13:36:08.494 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-11 13:36:08.494 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-11 13:36:18.152 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -62.4° outside [0.0, 180.0]
+2026-07-11 13:36:18.476 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-11 13:36:18.476 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-11 13:36:28.484 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-11 13:36:28.484 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-11 13:36:33.147 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -62.6° outside [0.0, 180.0]
+2026-07-11 13:36:38.493 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-11 13:36:38.494 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-11 13:36:48.152 | INFO     | src.tracker:track_pass:95 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Pass tracking complete (4 point errors)
+2026-07-11 13:36:48.153 | INFO     | src.hardware.sdr:stop_recording:54 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'norad_id': 25544} | MockSDR recording stopped
+2026-07-11 13:36:48.153 | INFO     | src.hardware.rotor:park:55 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'driver': 'MockRotor'} | Rotor parked at (az=0.0°, el=0.0°)
+2026-07-11 13:36:48.487 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 13:36:48.488 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 13:36:48.514 | INFO     | src.scheduler:_send_telemetry:107 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Pushed execution history to server
+2026-07-11 13:36:58.493 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 13:36:58.493 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 13:37:03.644 | INFO     | __main__:run:105 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Shutdown requested; cleaning up
+2026-07-11 13:37:03.645 | INFO     | src.scheduler:shutdown:73 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Worker scheduler stopped
+2026-07-11 13:37:03.645 | INFO     | src.hardware.rotor:park:55 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'driver': 'MockRotor'} | Rotor parked at (az=0.0°, el=0.0°)
+2026-07-11 13:37:03.646 | INFO     | __main__:run:114 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Worker daemon stopped
+2026-07-11 14:15:06.414 | INFO     | __main__:run:68 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Starting Dhritvan worker daemon
+2026-07-11 14:15:06.424 | INFO     | src.cache:connect:66 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'path': '/home/chiranthcs/Desktop/project/pppppppppppp/data/worker_cache.db'} | Offline cache ready
+2026-07-11 14:15:06.425 | INFO     | src.hardware.rotor:connect:39 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'driver': 'MockRotor'} | Rotor connected (mock)
+2026-07-11 14:15:06.428 | INFO     | src.scheduler:start:66 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Worker scheduler started (sync every 20s)
+2026-07-11 14:15:06.484 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 14:15:06.485 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 14:15:26.476 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 14:15:26.476 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 14:15:46.472 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 14:15:46.472 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 14:16:06.094 | INFO     | src.hardware.sdr:start_recording:48 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'norad_id': 25544, 'pipeline': None, 'freq': 145800000} | MockSDR recording started for ISS (ZARYA)
+2026-07-11 14:16:06.095 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -31.7° outside [0.0, 180.0]
+2026-07-11 14:16:06.458 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 14:16:06.459 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 14:16:21.084 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -31.3° outside [0.0, 180.0]
+2026-07-11 14:16:26.476 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 14:16:26.477 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 14:16:36.078 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -30.9° outside [0.0, 180.0]
+2026-07-11 14:16:46.470 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 14:16:46.471 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 14:16:51.075 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -30.6° outside [0.0, 180.0]
+2026-07-11 14:17:06.082 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -30.2° outside [0.0, 180.0]
+2026-07-11 14:17:06.461 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 14:17:06.461 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 14:30:35.457 | INFO     | src.tracker:track_pass:95 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Pass tracking complete (5 point errors)
+2026-07-11 14:30:35.458 | INFO     | src.hardware.sdr:stop_recording:54 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'norad_id': 25544} | MockSDR recording stopped
+2026-07-11 14:30:35.458 | INFO     | src.hardware.rotor:park:55 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'driver': 'MockRotor'} | Rotor parked at (az=0.0°, el=0.0°)
+2026-07-11 14:30:46.462 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-11 14:30:46.463 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-11 14:30:46.497 | INFO     | src.scheduler:_send_telemetry:107 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Pushed execution history to server
+2026-07-11 14:31:04.566 | INFO     | __main__:run:105 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Shutdown requested; cleaning up
+2026-07-11 14:31:04.566 | INFO     | src.scheduler:shutdown:73 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Worker scheduler stopped
+2026-07-11 14:31:04.567 | INFO     | src.hardware.rotor:park:55 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'driver': 'MockRotor'} | Rotor parked at (az=0.0°, el=0.0°)
+2026-07-11 14:31:04.570 | INFO     | __main__:run:114 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Worker daemon stopped
+2026-07-11 14:56:43.412 | INFO     | __main__:run:68 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Starting Dhritvan worker daemon
+2026-07-11 14:56:43.424 | INFO     | src.cache:connect:66 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'path': '/home/chiranthcs/Desktop/project/pppppppppppp/data/worker_cache.db'} | Offline cache ready
+2026-07-11 14:56:43.425 | INFO     | src.hardware.rotor:connect:39 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'driver': 'MockRotor'} | Rotor connected (mock)
+2026-07-11 14:56:43.427 | INFO     | src.scheduler:start:66 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Worker scheduler started (sync every 20s)
+2026-07-11 14:56:43.467 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 14:56:43.467 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 14:57:03.462 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 14:57:03.462 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 14:57:23.455 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 14:57:23.455 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 14:57:43.211 | INFO     | src.hardware.sdr:start_recording:48 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'norad_id': 25544, 'pipeline': None, 'freq': 145800000} | MockSDR recording started for ISS (ZARYA)
+2026-07-11 14:57:43.211 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -44.1° outside [0.0, 180.0]
+2026-07-11 14:57:43.454 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 14:57:43.454 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 14:57:58.208 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -44.5° outside [0.0, 180.0]
+2026-07-11 14:58:03.447 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 14:58:03.448 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 14:58:13.203 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -44.9° outside [0.0, 180.0]
+2026-07-11 14:58:23.455 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 14:58:23.455 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 14:58:28.198 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -45.3° outside [0.0, 180.0]
+2026-07-11 14:58:43.209 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -45.7° outside [0.0, 180.0]
+2026-07-11 14:58:43.451 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 14:58:43.451 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 14:58:58.206 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -46.2° outside [0.0, 180.0]
+2026-07-11 14:59:03.460 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 14:59:03.460 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 14:59:13.203 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -46.6° outside [0.0, 180.0]
+2026-07-11 14:59:23.451 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-11 14:59:23.451 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-11 14:59:28.198 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -47.0° outside [0.0, 180.0]
+2026-07-11 14:59:43.205 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -47.4° outside [0.0, 180.0]
+2026-07-11 14:59:43.441 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-11 14:59:43.441 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-11 14:59:58.207 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -47.8° outside [0.0, 180.0]
+2026-07-11 15:00:03.450 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-11 15:00:03.450 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-11 15:00:13.203 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -48.2° outside [0.0, 180.0]
+2026-07-11 15:00:23.445 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-11 15:00:23.445 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-11 15:00:28.194 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -48.6° outside [0.0, 180.0]
+2026-07-11 15:00:43.209 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -49.0° outside [0.0, 180.0]
+2026-07-11 15:00:43.453 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-11 15:00:43.453 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-11 15:00:58.208 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -49.5° outside [0.0, 180.0]
+2026-07-11 15:01:03.455 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-11 15:01:03.456 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-11 15:01:13.202 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -49.9° outside [0.0, 180.0]
+2026-07-11 15:01:23.445 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-11 15:01:23.446 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-11 15:01:28.196 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -50.3° outside [0.0, 180.0]
+2026-07-11 15:01:43.206 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -50.7° outside [0.0, 180.0]
+2026-07-11 15:01:43.454 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-11 15:01:43.455 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-11 15:01:58.206 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -51.1° outside [0.0, 180.0]
+2026-07-11 15:02:03.446 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-11 15:02:03.446 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-11 15:02:13.202 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -51.5° outside [0.0, 180.0]
+2026-07-11 15:02:23.444 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-11 15:02:23.444 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-11 15:02:28.198 | INFO     | src.tracker:track_pass:95 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Pass tracking complete (19 point errors)
+2026-07-11 15:02:28.199 | INFO     | src.hardware.sdr:stop_recording:54 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'norad_id': 25544} | MockSDR recording stopped
+2026-07-11 15:02:28.199 | INFO     | src.hardware.rotor:park:55 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'driver': 'MockRotor'} | Rotor parked at (az=0.0°, el=0.0°)
+2026-07-11 15:02:43.452 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:02:43.452 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:02:43.468 | INFO     | src.scheduler:_send_telemetry:107 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Pushed execution history to server
+2026-07-11 15:03:03.455 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:03:03.455 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:03:23.473 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:03:23.474 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:03:43.473 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:03:43.473 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:04:03.469 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:04:03.470 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:04:23.469 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:04:23.469 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:04:43.468 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:04:43.468 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:05:03.470 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:05:03.470 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:05:23.470 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:05:23.471 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:05:43.460 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:05:43.460 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:06:03.472 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:06:03.473 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:06:23.459 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:06:23.459 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:06:43.473 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:06:43.474 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:07:03.471 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:07:03.471 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:07:23.471 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:07:23.472 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:07:43.466 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:07:43.466 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:08:03.468 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:08:03.468 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:08:23.461 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:08:23.462 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:08:43.467 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:08:43.467 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:09:03.458 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:09:03.458 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:09:23.442 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:09:23.442 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:09:43.447 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:09:43.447 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:10:03.463 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:10:03.463 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:10:23.471 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:10:23.471 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:10:43.451 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:10:43.451 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:11:03.451 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:11:03.451 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:11:23.463 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:11:23.463 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:11:43.463 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:11:43.464 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 15:12:03.464 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 15:12:03.465 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 16:01:34.820 | INFO     | __main__:run:68 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Starting Dhritvan worker daemon
+2026-07-11 16:01:34.821 | INFO     | src.cache:connect:66 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'path': '/home/chiranthcs/Desktop/project/pppppppppppp/data/worker_cache.db'} | Offline cache ready
+2026-07-11 16:01:34.822 | INFO     | src.hardware.rotor:connect:39 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'driver': 'MockRotor'} | Rotor connected (mock)
+2026-07-11 16:01:34.824 | INFO     | src.scheduler:start:66 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Worker scheduler started (sync every 20s)
+2026-07-11 16:01:34.894 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 16:01:34.894 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 16:01:54.875 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 16:01:54.875 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 16:02:14.873 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 16:02:14.874 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 16:02:34.864 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 16:02:34.865 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 16:02:54.877 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 16:02:54.878 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 16:03:14.875 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 16:03:14.876 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-11 16:03:34.854 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-11 16:03:34.855 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-22 12:37:12.845 | INFO     | __main__:run:68 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Starting Dhritvan worker daemon
+2026-07-22 12:37:12.847 | INFO     | src.cache:connect:66 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'path': '/home/chiranthcs/Desktop/project/pppppppppppp/data/worker_cache.db'} | Offline cache ready
+2026-07-22 12:37:12.847 | INFO     | src.hardware.rotor:connect:39 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'driver': 'MockRotor'} | Rotor connected (mock)
+2026-07-22 12:37:12.851 | INFO     | src.scheduler:start:66 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Worker scheduler started (sync every 20s)
+2026-07-22 12:37:12.937 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:37:12.937 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:37:32.904 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:37:32.905 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:37:52.891 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:37:52.892 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:38:12.891 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:38:12.891 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:38:32.904 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:38:32.905 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:38:52.889 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:38:52.889 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:39:12.895 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:39:12.895 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:39:32.881 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:39:32.882 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:39:52.885 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:39:52.885 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:40:12.902 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:40:12.902 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:40:32.893 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:40:32.894 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:40:52.883 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:40:52.883 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:41:12.897 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:41:12.898 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:41:32.883 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:41:32.883 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:41:52.892 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:41:52.892 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:42:12.890 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:42:12.891 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:42:32.900 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:42:32.901 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:42:52.899 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:42:52.899 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:43:12.894 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:43:12.894 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:43:32.902 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:43:32.902 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:43:52.903 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:43:52.904 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:44:12.897 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:44:12.898 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:44:32.899 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:44:32.900 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:44:52.884 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:44:52.885 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:45:12.896 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:45:12.897 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:45:32.902 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:45:32.903 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:45:52.899 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:45:52.900 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:46:12.900 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:46:12.900 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:46:32.901 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:46:32.901 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:46:52.900 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:46:52.901 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:47:12.903 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:47:12.904 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:47:32.898 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:47:32.898 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:47:52.894 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:47:52.894 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:48:12.902 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:48:12.903 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:48:32.900 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:48:32.900 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:48:52.897 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:48:52.898 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:49:12.902 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:49:12.903 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:49:32.896 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:49:32.896 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:49:52.886 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:49:52.886 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:50:12.898 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:50:12.898 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:50:32.888 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:50:32.889 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:50:52.893 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:50:52.893 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:51:12.902 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:51:12.902 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:51:32.902 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:51:32.902 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:51:52.884 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:51:52.884 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:52:12.901 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:52:12.902 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:52:32.893 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:52:32.893 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:52:52.897 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:52:52.898 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:53:12.902 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:53:12.903 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:53:32.884 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:53:32.885 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:53:52.899 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:53:52.900 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:54:12.901 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:54:12.902 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:54:32.894 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:54:32.895 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:54:52.900 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:54:52.901 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:55:12.901 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:55:12.901 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:55:32.888 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:55:32.889 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:55:52.894 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:55:52.895 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:56:12.892 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:56:12.892 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:56:32.899 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:56:32.899 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:56:52.900 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:56:52.901 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:57:12.891 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:57:12.891 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:57:32.902 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:57:32.902 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:57:52.947 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:57:52.948 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:58:12.900 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:58:12.901 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:58:32.892 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:58:32.893 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:58:52.894 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:58:52.894 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:59:12.886 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:59:12.887 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:59:32.898 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:59:32.898 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 12:59:52.900 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 12:59:52.900 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:00:12.889 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:00:12.890 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:00:32.901 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:00:32.902 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:00:52.900 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:00:52.900 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:01:12.897 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:01:12.898 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:01:32.899 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:01:32.900 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:01:52.901 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:01:52.901 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:02:12.900 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:02:12.901 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:02:32.881 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:02:32.881 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:02:52.898 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:02:52.899 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:03:12.887 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:03:12.888 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:03:32.900 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:03:32.901 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:03:52.886 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:03:52.886 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:04:12.902 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:04:12.903 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:04:32.881 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:04:32.881 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:04:52.893 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:04:52.894 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:05:12.901 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:05:12.902 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:05:32.889 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:05:32.890 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:05:52.881 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:05:52.882 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:06:12.901 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:06:12.901 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:06:32.901 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:06:32.901 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:06:52.901 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:06:52.902 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:07:12.902 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:07:12.902 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:07:32.900 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:07:32.901 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:07:52.907 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:07:52.908 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:08:12.883 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:08:12.883 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:08:32.894 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:08:32.895 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:08:52.899 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:08:52.900 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:09:12.900 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:09:12.900 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:09:32.882 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:09:32.883 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:09:52.901 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:09:52.901 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:10:12.881 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:10:12.881 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:10:32.881 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:10:32.881 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:10:52.887 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:10:52.888 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:11:12.881 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:11:12.881 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:11:32.890 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:11:32.890 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:11:52.890 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:11:52.891 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:12:12.889 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:12:12.889 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:12:32.897 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:12:32.897 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:12:52.889 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:12:52.889 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:13:12.888 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:13:12.888 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:13:32.897 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:13:32.897 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:13:52.895 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:13:52.896 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:14:12.900 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:14:12.900 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:14:32.870 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:14:32.871 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:14:52.901 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:14:52.901 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:15:12.902 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:15:12.903 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:15:32.891 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:15:32.891 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:15:52.889 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:15:52.890 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:16:12.882 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:16:12.883 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:16:32.901 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:16:32.902 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:16:52.880 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:16:52.880 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:17:12.881 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:17:12.882 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:17:32.891 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:17:32.892 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:17:52.902 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:17:52.903 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:18:12.901 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:18:12.901 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:18:32.900 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:18:32.900 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:18:52.899 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:18:52.899 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:19:12.885 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:19:12.886 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:19:32.901 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:19:32.901 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:19:52.889 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:19:52.890 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:20:12.900 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:20:12.900 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:20:32.880 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:20:32.881 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:20:52.889 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:20:52.889 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:21:12.895 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:21:12.896 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:21:32.900 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:21:32.901 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:21:52.896 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:21:52.897 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:22:12.893 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:22:12.893 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:22:32.876 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:22:32.877 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:22:52.887 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:22:52.888 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:23:12.896 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:23:12.896 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:23:32.885 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:23:32.885 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:23:52.900 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:23:52.900 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:24:12.903 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:24:12.904 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:24:32.888 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:24:32.889 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:24:52.903 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:24:52.904 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:25:12.893 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:25:12.893 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:25:32.901 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:25:32.901 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:25:52.902 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:25:52.902 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-22 13:26:12.881 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-22 13:26:12.881 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-23 17:03:51.173 | INFO     | __main__:run:68 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Starting Dhritvan worker daemon
+2026-07-23 17:03:51.174 | INFO     | src.cache:connect:66 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'path': '/home/chiranthcs/Desktop/project/pppppppppppp/data/worker_cache.db'} | Offline cache ready
+2026-07-23 17:03:51.174 | INFO     | src.hardware.rotor:connect:39 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'driver': 'MockRotor'} | Rotor connected (mock)
+2026-07-23 17:03:51.176 | INFO     | src.scheduler:start:66 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Worker scheduler started (sync every 20s)
+2026-07-23 17:03:51.215 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-23 17:03:51.215 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-23 17:04:11.221 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-23 17:04:11.221 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-23 17:04:31.210 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-23 17:04:31.211 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-23 17:04:51.230 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-23 17:04:51.230 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-23 17:05:04.924 | INFO     | src.hardware.sdr:start_recording:48 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'norad_id': 25544, 'pipeline': None, 'freq': 145800000} | MockSDR recording started for ISS (ZARYA)
+2026-07-23 17:05:04.925 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 3, 'norad_id': 25544} | Skipping track point (localized): elevation -66.9° outside [0.0, 180.0]
+2026-07-23 17:05:11.201 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-23 17:05:11.202 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-23 17:05:19.921 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 3, 'norad_id': 25544} | Skipping track point (localized): elevation -67.2° outside [0.0, 180.0]
+2026-07-23 17:05:31.196 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-23 17:05:31.196 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-23 17:05:34.917 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 3, 'norad_id': 25544} | Skipping track point (localized): elevation -67.4° outside [0.0, 180.0]
+2026-07-23 17:05:49.929 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 3, 'norad_id': 25544} | Skipping track point (localized): elevation -67.7° outside [0.0, 180.0]
+2026-07-23 17:05:51.196 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-23 17:05:51.196 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-23 17:06:04.927 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 3, 'norad_id': 25544} | Skipping track point (localized): elevation -67.9° outside [0.0, 180.0]
+2026-07-23 17:06:11.209 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-23 17:06:11.209 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-23 17:06:19.921 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 3, 'norad_id': 25544} | Skipping track point (localized): elevation -68.1° outside [0.0, 180.0]
+2026-07-23 17:06:31.213 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-23 17:06:31.214 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-23 17:06:34.917 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 3, 'norad_id': 25544} | Skipping track point (localized): elevation -68.4° outside [0.0, 180.0]
+2026-07-23 17:06:49.925 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 3, 'norad_id': 25544} | Skipping track point (localized): elevation -68.6° outside [0.0, 180.0]
+2026-07-23 17:06:51.193 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-23 17:06:51.194 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-23 17:07:04.925 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 3, 'norad_id': 25544} | Skipping track point (localized): elevation -68.8° outside [0.0, 180.0]
+2026-07-23 17:07:11.200 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-23 17:07:11.200 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-23 17:07:19.921 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 3, 'norad_id': 25544} | Skipping track point (localized): elevation -69.0° outside [0.0, 180.0]
+2026-07-23 17:07:31.213 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-23 17:07:31.213 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-23 17:07:34.918 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 3, 'norad_id': 25544} | Skipping track point (localized): elevation -69.2° outside [0.0, 180.0]
+2026-07-23 17:07:49.930 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 3, 'norad_id': 25544} | Skipping track point (localized): elevation -69.4° outside [0.0, 180.0]
+2026-07-23 17:07:51.195 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-23 17:07:51.195 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-23 17:08:04.927 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 3, 'norad_id': 25544} | Skipping track point (localized): elevation -69.5° outside [0.0, 180.0]
+2026-07-23 17:08:11.207 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-23 17:08:11.207 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-23 17:08:19.921 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 3, 'norad_id': 25544} | Skipping track point (localized): elevation -69.7° outside [0.0, 180.0]
+2026-07-23 17:08:31.204 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-23 17:08:31.205 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-23 17:08:34.917 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 3, 'norad_id': 25544} | Skipping track point (localized): elevation -69.9° outside [0.0, 180.0]
+2026-07-23 17:08:49.930 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 3, 'norad_id': 25544} | Skipping track point (localized): elevation -70.0° outside [0.0, 180.0]
+2026-07-23 17:08:51.204 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-23 17:08:51.205 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-23 17:09:04.925 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 3, 'norad_id': 25544} | Skipping track point (localized): elevation -70.2° outside [0.0, 180.0]
+2026-07-23 17:09:11.202 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-23 17:09:11.202 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-23 17:09:19.921 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 3, 'norad_id': 25544} | Skipping track point (localized): elevation -70.3° outside [0.0, 180.0]
+2026-07-23 17:09:31.206 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-23 17:09:31.206 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-23 17:09:34.917 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 3, 'norad_id': 25544} | Skipping track point (localized): elevation -70.5° outside [0.0, 180.0]
+2026-07-23 17:09:49.929 | INFO     | src.tracker:track_pass:95 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 3, 'norad_id': 25544} | Pass tracking complete (19 point errors)
+2026-07-23 17:09:49.930 | INFO     | src.hardware.sdr:stop_recording:54 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'norad_id': 25544} | MockSDR recording stopped
+2026-07-23 17:09:49.930 | INFO     | src.hardware.rotor:park:55 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'driver': 'MockRotor'} | Rotor parked at (az=0.0°, el=0.0°)
+2026-07-23 17:09:51.206 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:09:51.207 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:09:51.223 | INFO     | src.scheduler:_send_telemetry:107 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Pushed execution history to server
+2026-07-23 17:10:11.218 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:10:11.218 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:10:31.217 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:10:31.217 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:10:51.213 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:10:51.213 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:11:11.212 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:11:11.213 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:11:31.218 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:11:31.219 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:11:51.214 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:11:51.214 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:12:11.219 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:12:11.219 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:12:31.220 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:12:31.220 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:12:51.217 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:12:51.217 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:13:11.204 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:13:11.205 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:13:31.204 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:13:31.204 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:13:51.224 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:13:51.224 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:14:11.224 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:14:11.224 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:14:31.209 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:14:31.210 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:14:51.204 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:14:51.205 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:15:11.204 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:15:11.204 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:15:31.218 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:15:31.219 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:15:51.222 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:15:51.222 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:16:11.222 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:16:11.222 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:16:31.222 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:16:31.223 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:16:51.223 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:16:51.223 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:17:11.210 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:17:11.211 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:17:31.218 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:17:31.218 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:17:51.205 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:17:51.205 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:18:11.213 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:18:11.213 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:18:31.218 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:18:31.218 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:18:51.221 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:18:51.221 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:19:11.217 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:19:11.217 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:19:31.216 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:19:31.217 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:19:51.216 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:19:51.217 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:20:11.220 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:20:11.220 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:20:31.222 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:20:31.222 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:20:51.209 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:20:51.209 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:21:11.222 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:21:11.222 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:21:31.222 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:21:31.222 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:21:51.220 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:21:51.220 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:22:11.219 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:22:11.219 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:22:31.216 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:22:31.217 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:22:51.204 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:22:51.204 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:23:11.216 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:23:11.216 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:23:31.215 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:23:31.215 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:23:51.206 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:23:51.206 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:24:11.205 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:24:11.205 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:24:31.217 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:24:31.217 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:24:51.220 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:24:51.220 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:25:11.212 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:25:11.212 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:25:31.211 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:25:31.211 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:25:51.219 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:25:51.220 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:26:11.222 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:26:11.222 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:26:31.217 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:26:31.217 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:26:51.219 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:26:51.220 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:27:11.212 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:27:11.213 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:27:31.209 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:27:31.209 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:27:51.223 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:27:51.223 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:28:11.216 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:28:11.216 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:28:31.213 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:28:31.213 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:28:51.222 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:28:51.222 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:29:11.222 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:29:11.223 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:29:31.227 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:29:31.227 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:29:51.225 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:29:51.225 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:30:11.207 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:30:11.208 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:30:31.212 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:30:31.212 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:30:51.208 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:30:51.209 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:31:11.207 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:31:11.207 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:31:31.204 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:31:31.205 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:31:51.205 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:31:51.205 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:32:11.207 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:32:11.207 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:32:31.207 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:32:31.208 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:32:51.203 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:32:51.203 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:33:11.210 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:33:11.210 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:33:31.208 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:33:31.208 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:33:51.204 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:33:51.204 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:34:11.221 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:34:11.221 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:34:31.208 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:34:31.208 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:34:51.214 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:34:51.214 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:35:11.220 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:35:11.221 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:35:31.220 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:35:31.220 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:35:51.225 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:35:51.225 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:36:11.213 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:36:11.213 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:36:31.216 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:36:31.217 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:36:51.224 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:36:51.224 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:37:11.213 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:37:11.214 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:37:31.223 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:37:31.224 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:37:51.204 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:37:51.204 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:38:11.213 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:38:11.213 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:38:31.223 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:38:31.223 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:38:51.215 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:38:51.215 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:39:11.205 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:39:11.205 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:39:31.224 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:39:31.224 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:39:51.220 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:39:51.221 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:40:11.221 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:40:11.221 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:40:31.222 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:40:31.223 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:40:51.225 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:40:51.225 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:41:11.220 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:41:11.221 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:41:31.215 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:41:31.215 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:41:51.223 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:41:51.223 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:42:11.225 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:42:11.225 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:42:31.220 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:42:31.221 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:42:51.218 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:42:51.218 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:43:11.220 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:43:11.220 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:43:31.213 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:43:31.213 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:43:51.221 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:43:51.221 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:44:11.223 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:44:11.223 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:44:31.219 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:44:31.220 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:44:51.216 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:44:51.217 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:45:11.221 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:45:11.222 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:45:31.214 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:45:31.214 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:45:51.217 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:45:51.217 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:46:11.222 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:46:11.223 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:46:31.213 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:46:31.213 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:46:51.209 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:46:51.210 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:47:11.219 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:47:11.219 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:47:31.204 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:47:31.205 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:47:51.211 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:47:51.211 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:48:11.217 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:48:11.217 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:48:31.223 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:48:31.223 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:48:51.224 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:48:51.225 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:49:11.206 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:49:11.206 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:49:31.210 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:49:31.210 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:49:51.205 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:49:51.205 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:50:11.218 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:50:11.219 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:50:31.221 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:50:31.222 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:50:51.223 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:50:51.223 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:51:11.214 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:51:11.214 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:51:31.206 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:51:31.207 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:51:51.211 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:51:51.211 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:52:11.218 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:52:11.218 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:52:31.217 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:52:31.217 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:52:51.242 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:52:51.243 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:53:11.211 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:53:11.211 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:53:31.222 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:53:31.222 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:53:51.209 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:53:51.209 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:54:11.212 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:54:11.212 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:54:31.212 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:54:31.213 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:54:51.206 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:54:51.206 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:55:11.220 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:55:11.220 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:55:31.209 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:55:31.209 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:55:51.221 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:55:51.222 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:56:11.222 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:56:11.222 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:56:31.217 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:56:31.217 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:56:51.203 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:56:51.203 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:57:11.219 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:57:11.219 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:57:31.221 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:57:31.222 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:57:51.218 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:57:51.219 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:58:11.218 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:58:11.218 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:58:31.218 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Schedule persisted to offline cache
+2026-07-23 17:58:31.219 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 1} | Synced schedule from server
+2026-07-23 17:58:50.938 | INFO     | __main__:run:105 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Shutdown requested; cleaning up
+2026-07-23 17:58:50.939 | INFO     | src.scheduler:shutdown:73 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Worker scheduler stopped
+2026-07-23 17:58:50.939 | INFO     | src.hardware.rotor:park:55 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'driver': 'MockRotor'} | Rotor parked at (az=0.0°, el=0.0°)
+2026-07-23 17:58:50.940 | INFO     | __main__:run:114 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Worker daemon stopped
+2026-07-23 23:47:28.651 | INFO     | __main__:run:68 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Starting Dhritvan worker daemon
+2026-07-23 23:47:28.652 | INFO     | src.cache:connect:66 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'path': '/home/chiranthcs/Desktop/project/pppppppppppp/data/worker_cache.db'} | Offline cache ready
+2026-07-23 23:47:28.652 | INFO     | src.hardware.rotor:connect:39 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'driver': 'MockRotor'} | Rotor connected (mock)
+2026-07-23 23:47:28.654 | INFO     | src.scheduler:start:66 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Worker scheduler started (sync every 20s)
+2026-07-23 23:47:28.694 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-23 23:47:28.694 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-23 23:47:48.686 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-23 23:47:48.686 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-23 23:48:08.688 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Schedule persisted to offline cache
+2026-07-23 23:48:08.688 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 0} | Synced schedule from server
+2026-07-23 23:48:28.701 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-23 23:48:28.701 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-23 23:48:42.367 | INFO     | src.hardware.sdr:start_recording:48 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'norad_id': 25544, 'pipeline': None, 'freq': 145800000} | MockSDR recording started for ISS (ZARYA)
+2026-07-23 23:48:42.368 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -87.4° outside [0.0, 180.0]
+2026-07-23 23:48:48.678 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-23 23:48:48.679 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-23 23:48:57.357 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -87.6° outside [0.0, 180.0]
+2026-07-23 23:49:08.690 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-23 23:49:08.690 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-23 23:49:12.354 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -87.7° outside [0.0, 180.0]
+2026-07-23 23:49:27.357 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -87.7° outside [0.0, 180.0]
+2026-07-23 23:49:28.675 | INFO     | src.cache:save_schedule:109 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Schedule persisted to offline cache
+2026-07-23 23:49:28.675 | INFO     | src.scheduler:sync_once:83 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'count': 2} | Synced schedule from server
+2026-07-23 23:49:42.365 | WARNING  | src.tracker:track_pass:92 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'pass_id': 1, 'norad_id': 25544} | Skipping track point (localized): elevation -87.6° outside [0.0, 180.0]
+2026-07-23 23:49:42.886 | INFO     | __main__:run:107 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Shutdown requested; cleaning up
+2026-07-23 23:49:42.887 | INFO     | src.scheduler:shutdown:73 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Worker scheduler stopped
+2026-07-23 23:49:42.888 | INFO     | src.hardware.rotor:park:55 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'driver': 'MockRotor'} | Rotor parked at (az=0.0°, el=0.0°)
+2026-07-23 23:49:42.888 | INFO     | src.hardware.sdr:stop_recording:54 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'norad_id': 25544} | MockSDR recording stopped
+2026-07-23 23:49:42.890 | INFO     | src.hardware.rotor:park:55 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01', 'driver': 'MockRotor'} | Rotor parked at (az=0.0°, el=0.0°)
+2026-07-23 23:49:42.894 | INFO     | __main__:run:116 | {'tier': 'worker', 'worker_id': 'rpi-groundstation-01'} | Worker daemon stopped
